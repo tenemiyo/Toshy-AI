@@ -1,4 +1,4 @@
-登志AIv1.1.1 root
+toshyAIv1.1.1 root
 
 プロンプト
 main_module_v2.txt
